@@ -1,0 +1,65 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+
+
+
+
+.card-hover-effect {
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+
+.card-hover-effect:hover {
+  transform: translateX(-10px) translateY(-10px);
+  box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.2); 
+}
+
+
+.inner-card-wrapper {
+  background-color: white; 
+  padding: 8px; 
+  border-radius: 1rem; 
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); 
+}
+
+.inner-card {
+  border: 2px solid #f3f4f6; 
+  border-radius: 0.75rem; 
+  overflow: hidden; 
+}
+
+
+.blob-1 {
+  width: 150px;
+  height: 150px;
+  background: linear-gradient(135deg, #ef4444, #ec4899); 
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  filter: blur(40px);
+  opacity: 0.6;
+}
+
+.blob-2 {
+  width: 200px;
+  height: 200px;
+  background: linear-gradient(135deg, #6b21a8, #8b5cf6); 
+  border-radius: 30% 70% 50% 50% / 50% 30% 70% 50%;
+  filter: blur(50px);
+  opacity: 0.5;
+}
+
+.blob-3 {
+  width: 180px;
+  height: 180px;
+  background: linear-gradient(135deg, #2563eb, #3b82f6); 
+  border-radius: 60% 40% 40% 60% / 70% 30% 70% 30%;
+  filter: blur(45px);
+  opacity: 0.6;
+}
